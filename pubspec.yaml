@@ -1,0 +1,44 @@
+name: zalo_app
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_core: ^3.1.1
+  cloud_firestore: ^5.0.2
+  firebase_auth: ^5.1.1
+  image_picker: ^1.1.2
+  firebase_storage: ^12.1.0
+  cupertino_icons: ^1.0.8
+  intl: ^0.19.0 # Thêm thư viện intl
+
+  # Thêm Google Fonts
+  google_fonts: ^6.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  
+  # Thư viện tạo icon app tự động
+  flutter_launcher_icons: ^0.13.1
+
+# Cấu hình icon app
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: false # Tắt iOS để tránh lỗi vì không có thư mục iOS
+  image_path: "assets/icon/icon_app.png.png" 
+  min_sdk_android: 21
+
+flutter:
+  uses-material-design: true
+  
+  # Khai báo assets để sau này dùng ảnh trong app
+  assets:
+    - assets/icon/
